@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.env
+*.egg-info/
+dist/
+build/
+.DS_Store
+*.ipynb_checkpoints
+/data/*.csv
+/data/*.parquet
+/data/*.json
+*.pkl
+.mypy_cache/
+*.so
